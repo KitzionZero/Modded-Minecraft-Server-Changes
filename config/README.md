@@ -1,0 +1,1 @@
+Server and mod config files go here, mirroring the server's own folder layout (for example `config/server.properties`, `config/config/<mod>.toml`, `config/defaultconfigs/`). Strip secrets before committing.
